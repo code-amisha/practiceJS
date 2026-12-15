@@ -1,0 +1,52 @@
+body{
+    margin :0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 3.5rem;
+    background-color: rgb(132, 210, 30);
+    padding:8px;
+    color: white;
+}
+
+.choices{
+    margin :10px 0 ;
+}
+
+.choices button{
+    font-size: 3rem;
+    background-color: darkgreen;
+    border-radius: 50%;
+    padding: 10px;
+    border: none;
+}
+
+#playerChoice , #computerChoice{
+    font-size: 2rem;
+    margin: 10px , 0;
+}
+
+#result{
+    font-size: 2rem;
+    margin-top:10px ;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#playerScore , #computerScore{
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.greentext, #playerScoreDisplay{
+    color: green !important;
+}
+
+.redtext, #computerScoreDisplay{
+    color: red !important;
+}
